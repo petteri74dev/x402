@@ -48,7 +48,7 @@ svm = [
 ]
 
 # MCP (Model Context Protocol) integration
-mcp = ["mcp>=1.0.0"]
+mcp = ["mcp>=1.27.2"]
 
 # Extensions - optional functionality
 extensions = ["jsonschema>=4.0.0"]
@@ -83,7 +83,7 @@ dev = [
     "solders>=0.27.0",
     "solana>=0.36.0",
     # MCP dependencies
-    "mcp>=1.26.0",
+    "mcp>=1.27.2",
     "nest-asyncio>=1.6.0",
     # Extensions dependencies
     "jsonschema>=4.0.0",
